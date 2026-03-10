@@ -1,0 +1,133 @@
+graph TB
+    %% --- Origen primordial ---
+    Caos(Caos)
+
+    %% --- Primera generación: Surgidos de Caos ---
+    Caos --> Gea(Gea)
+    Caos --> Urano(Urano)
+    Caos --> Tártaro(Tártaro)
+
+    %% --- Hijos de Gea y Urano (Titanes, Cíclopes, Hecatónquiros) ---
+    Gea --> Crono & Rea & Hiperión & Tea & Océano & Tetis & Jápeto & Temis & Mnemósine
+    Urano --> Crono & Rea & Hiperión & Tea & Océano & Tetis & Jápeto & Temis & Mnemósine
+
+    Gea --> Brontes & Estéropes & Arges
+    Urano --> Brontes & Estéropes & Arges
+
+    Gea --> Coto & Briareo & Giges
+    Urano --> Coto & Briareo & Giges
+
+    %% --- Hijo de Gea y Tártaro ---
+    Gea --> Tifón
+    Tártaro --> Tifón
+
+    %% --- Segunda generación: Titanes y sus uniones ---
+    subgraph Titanes [Titanes]
+        Crono
+        Rea
+        Hiperión
+        Tea
+        Océano
+        Tetis
+        Jápeto
+        Temis
+        Mnemósine
+    end
+
+    subgraph Ciclopes [Cíclopes]
+        Brontes
+        Estéropes
+        Arges
+    end
+
+    subgraph Hecatonquiros [Hecatónquiros]
+        Coto
+        Briareo
+        Giges
+    end
+
+    %% --- Hijos de los Titanes ---
+    subgraph Hijos_Crono_Rea [Hijos de Crono y Rea]
+        Hestia
+        Deméter
+        Hera
+        Hades
+        Poseidón
+        Zeus
+    end
+    Crono --> Hestia & Deméter & Hera & Hades & Poseidón & Zeus
+    Rea --> Hestia & Deméter & Hera & Hades & Poseidón & Zeus
+
+    subgraph Hijos_Hiperion_Tea [Hijos de Hiperión y Tea]
+        Helios
+        Selene
+        Eos
+    end
+    Hiperión --> Helios & Selene & Eos
+    Tea --> Helios & Selene & Eos
+
+    subgraph Hijos_Oceano_Tetis [Hijos de Océano y Tetis]
+        Clímene
+        Metis
+        Eurínome
+    end
+    Océano --> Clímene & Metis & Eurínome
+    Tetis --> Clímene & Metis & Eurínome
+
+    subgraph Hijos_Japeto_Climene [Hijos de Jápeto y Clímene]
+        Atlas
+        Prometeo
+        Epimeteo
+        Menecio
+    end
+    Jápeto --> Atlas & Prometeo & Epimeteo & Menecio
+    Clímene --> Atlas & Prometeo & Epimeteo & Menecio
+
+    %% --- Tercera generación: Descendencia de Zeus ---
+    subgraph Esposas_Zeus [Esposas de Zeus]
+        Metis
+        Temis
+        Eurínome
+        Deméter
+        Mnemósine
+        Leto(Leto)
+        Hera
+    end
+
+    subgraph Hijos_Zeus [Hijos de Zeus]
+        Atenea
+        Horas
+        Moiras
+        Cárites
+        Perséfone
+        Calíope
+        Clío
+        Erato
+        Euterpe
+        Melpómene
+        Polimnia
+        Talía
+        Terpsícore
+        Urania
+        Apolo
+        Ártemis
+        Ares
+        Hebe
+        Ilitia
+    end
+
+    Zeus --> Atenea & Horas & Moiras & Cárites & Perséfone
+    Zeus --> Calíope & Clío & Erato & Euterpe & Melpómene & Polimnia & Talía & Terpsícore & Urania
+    Zeus --> Apolo & Ártemis
+    Zeus --> Ares & Hebe & Ilitia
+
+    Metis --> Atenea
+    Temis --> Horas & Moiras
+    Eurínome --> Cárites
+    Deméter --> Perséfone
+    Mnemósine --> Calíope & Clío & Erato & Euterpe & Melpómene & Polimnia & Talía & Terpsícore & Urania
+    Leto --> Apolo & Ártemis
+    Hera --> Ares & Hebe & Ilitia
+
+    %% --- Hijo de Hera sola ---
+    Hera --> Hefesto(Hefesto)
